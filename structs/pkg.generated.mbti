@@ -1,0 +1,25 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "studylessshape/leetcode-moonbit/structs"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) struct ListNode[T] {
+  mut val : T
+  mut next : ListNode[T]?
+}
+pub fn[T] ListNode::ListNode(T, next? : Self[T]?) -> Self[T]
+pub fn[T] ListNode::from_array(Array[T]) -> Self[T]?
+pub fn[T : @debug.Debug] ListNode::to_repr(Self[T]) -> @debug.Repr
+pub impl[T : Show] Show for ListNode[T]
+
+// Type aliases
+
+// Traits
