@@ -8,6 +8,8 @@ import {
 // Values
 pub fn add_two_numbers(@structs.ListNode[Int32], @structs.ListNode[Int32]) -> @structs.ListNode[Int32]
 
+pub fn length_of_longest_substring(String) -> Int32
+
 pub fn two_sum(Array[Int32], Int32) -> Array[Int32]
 
 // Errors
